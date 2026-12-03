@@ -4,7 +4,7 @@
 
 Live every day as Section "SOL Treasuries" on **[dailymarket.report](https://dailymarket.report/#sol-treasuries)**, a free macro and crypto dashboard. This repository is the feature on its own, runnable in one command.
 
-**Demo video (2 min):** https://youtu.be/uV7UNhOCLac
+**Demo video:** https://youtu.be/uV7UNhOCLac
 
 ![Overview](docs/screenshots/1-overview.png)
 

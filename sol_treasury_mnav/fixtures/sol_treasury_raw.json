@@ -1,0 +1,1288 @@
+{
+ "fetched_at": "2026-12-03T05:00:57.052301+00:00",
+ "cg_plan": "analyst",
+ "sol_market": {
+  "price": 70.54,
+  "change_24h_pct": -2.95517,
+  "circulating_supply": 592890916.665743
+ },
+ "entities": {
+  "forward-industries": {
+   "id": "forward-industries",
+   "name": "Forward Industries",
+   "symbol": "FWDI.US",
+   "type": "company",
+   "m_nav": 0.45,
+   "total_treasury_value_usd": 615685509.1885014,
+   "unrealized_pnl": null,
+   "holdings": [
+    {
+     "coin_id": "solana",
+     "amount": 8727694.0,
+     "current_value_usd": 615685509.1885014,
+     "average_entry_value_usd": null,
+     "unrealized_pnl": null
+    }
+   ]
+  },
+  "defi-dev": {
+   "id": "defi-dev",
+   "name": "DeFi Development Corp.",
+   "symbol": "DFDV.US",
+   "type": "company",
+   "m_nav": 0.74,
+   "total_treasury_value_usd": 183420072.2609779,
+   "unrealized_pnl": null,
+   "holdings": [
+    {
+     "coin_id": "solana",
+     "amount": 2600948.0,
+     "current_value_usd": 183420072.2609779,
+     "average_entry_value_usd": null,
+     "unrealized_pnl": null
+    }
+   ]
+  },
+  "upexi": {
+   "id": "upexi",
+   "name": "Upexi",
+   "symbol": "UPXI.US",
+   "type": "company",
+   "m_nav": 1.56,
+   "total_treasury_value_usd": 153255364.8584463,
+   "unrealized_pnl": -172085853.1415537,
+   "holdings": [
+    {
+     "coin_id": "solana",
+     "amount": 2173204.0,
+     "current_value_usd": 153255364.8584463,
+     "average_entry_value_usd": 149.7057883199184,
+     "unrealized_pnl": -172085853.1415537
+    }
+   ]
+  },
+  "solana-company": {
+   "id": "solana-company",
+   "name": "Solana Company",
+   "symbol": "HSDT.US",
+   "type": "company",
+   "m_nav": null,
+   "total_treasury_value_usd": 145604810.76071858,
+   "unrealized_pnl": -309544189.2392814,
+   "holdings": [
+    {
+     "coin_id": "solana",
+     "amount": 2064717.0,
+     "current_value_usd": 145604810.76071858,
+     "average_entry_value_usd": 220.44134862065843,
+     "unrealized_pnl": -309544189.2392814
+    }
+   ]
+  },
+  "galaxy-digital-holdings-ltd": {
+   "id": "galaxy-digital-holdings-ltd",
+   "name": "Galaxy Digital Holdings Ltd",
+   "symbol": "GLXY.US",
+   "type": "company",
+   "m_nav": 5.28,
+   "total_treasury_value_usd": 1527915480.5930681,
+   "unrealized_pnl": -116970519.40693188,
+   "holdings": [
+    {
+     "coin_id": "bitcoin",
+     "amount": 21084.0,
+     "current_value_usd": 1236088298.132647,
+     "average_entry_value_usd": 62030.82906469361,
+     "unrealized_pnl": -71769701.86735296
+    },
+    {
+     "coin_id": "ethereum",
+     "amount": 97764.0,
+     "current_value_usd": 160863745.11201972,
+     "average_entry_value_usd": 1618.0086739495111,
+     "unrealized_pnl": 2680745.1120197177
+    },
+    {
+     "coin_id": "hyperliquid",
+     "amount": 1212527.0,
+     "current_value_usd": 77308996.47581139,
+     "average_entry_value_usd": 67.6067419529627,
+     "unrealized_pnl": -4666003.524188608
+    },
+    {
+     "coin_id": "near",
+     "amount": 0.0,
+     "current_value_usd": 0.0,
+     "average_entry_value_usd": null,
+     "unrealized_pnl": null
+    },
+    {
+     "coin_id": "ripple",
+     "amount": 0.0,
+     "current_value_usd": 0.0,
+     "average_entry_value_usd": null,
+     "unrealized_pnl": null
+    },
+    {
+     "coin_id": "solana",
+     "amount": 760835.0,
+     "current_value_usd": 53654440.87258996,
+     "average_entry_value_usd": 127.3206411376974,
+     "unrealized_pnl": -43215559.12741004
+    }
+   ]
+  },
+  "yueda-digital-holding": {
+   "id": "yueda-digital-holding",
+   "name": "Yueda Digital Holding",
+   "symbol": "YDKG.US",
+   "type": "company",
+   "m_nav": null,
+   "total_treasury_value_usd": 133698980.77171643,
+   "unrealized_pnl": null,
+   "holdings": [
+    {
+     "coin_id": "bitcoin",
+     "amount": 819.07,
+     "current_value_usd": 48019485.97758998,
+     "average_entry_value_usd": null,
+     "unrealized_pnl": null
+    },
+    {
+     "coin_id": "ethereum",
+     "amount": 19928.91,
+     "current_value_usd": 32791611.417294513,
+     "average_entry_value_usd": null,
+     "unrealized_pnl": null
+    },
+    {
+     "coin_id": "solana",
+     "amount": 749965.0,
+     "current_value_usd": 52887883.37683194,
+     "average_entry_value_usd": null,
+     "unrealized_pnl": null
+    }
+   ]
+  },
+  "sol-strategies": {
+   "id": "sol-strategies",
+   "name": "SOL Strategies",
+   "symbol": "HODL.CN",
+   "type": "company",
+   "m_nav": 2.0,
+   "total_treasury_value_usd": 37590230.68434727,
+   "unrealized_pnl": null,
+   "holdings": [
+    {
+     "coin_id": "solana",
+     "amount": 533040.0,
+     "current_value_usd": 37590230.68434727,
+     "average_entry_value_usd": null,
+     "unrealized_pnl": null
+    }
+   ]
+  },
+  "phoenix-group-plc": {
+   "id": "phoenix-group-plc",
+   "name": "Phoenix Group PLC",
+   "symbol": "PHX.AD",
+   "type": "company",
+   "m_nav": null,
+   "total_treasury_value_usd": 73409421.20912784,
+   "unrealized_pnl": null,
+   "holdings": [
+    {
+     "coin_id": "bitcoin",
+     "amount": 641.0,
+     "current_value_usd": 37579804.54861633,
+     "average_entry_value_usd": null,
+     "unrealized_pnl": null
+    },
+    {
+     "coin_id": "solana",
+     "amount": 508074.0,
+     "current_value_usd": 35829616.66051151,
+     "average_entry_value_usd": null,
+     "unrealized_pnl": null
+    }
+   ]
+  },
+  "bitgo-holdings": {
+   "id": "bitgo-holdings",
+   "name": "BitGo Holdings",
+   "symbol": "BTGO.US",
+   "type": "company",
+   "m_nav": null,
+   "total_treasury_value_usd": 248399796.2643838,
+   "unrealized_pnl": -43857203.73561621,
+   "holdings": [
+    {
+     "coin_id": "bitcoin",
+     "amount": 3854.0,
+     "current_value_usd": 225947842.01305357,
+     "average_entry_value_usd": 66793.98028022834,
+     "unrealized_pnl": -31476157.986946434
+    },
+    {
+     "coin_id": "solana",
+     "amount": 318375.0,
+     "current_value_usd": 22451954.251330223,
+     "average_entry_value_usd": 109.40871613663133,
+     "unrealized_pnl": -12381045.748669777
+    }
+   ]
+  },
+  "defi-technologies": {
+   "id": "defi-technologies",
+   "name": "DeFi Technologies",
+   "symbol": "DEFI.NE",
+   "type": "company",
+   "m_nav": 1.17,
+   "total_treasury_value_usd": 160096635.31975007,
+   "unrealized_pnl": null,
+   "holdings": [
+    {
+     "coin_id": "bitcoin",
+     "amount": 2596.9563,
+     "current_value_usd": 152251341.9271417,
+     "average_entry_value_usd": null,
+     "unrealized_pnl": null
+    },
+    {
+     "coin_id": "coredaoorg",
+     "amount": 7100000.0,
+     "current_value_usd": 51921.96975560525,
+     "average_entry_value_usd": null,
+     "unrealized_pnl": null
+    },
+    {
+     "coin_id": "ethereum",
+     "amount": 0.0,
+     "current_value_usd": 0.0,
+     "average_entry_value_usd": null,
+     "unrealized_pnl": null
+    },
+    {
+     "coin_id": "litecoin",
+     "amount": 6233.43,
+     "current_value_usd": 256784.11226028315,
+     "average_entry_value_usd": null,
+     "unrealized_pnl": null
+    },
+    {
+     "coin_id": "solana",
+     "amount": 61000.0,
+     "current_value_usd": 4301748.596250157,
+     "average_entry_value_usd": null,
+     "unrealized_pnl": null
+    },
+    {
+     "coin_id": "sui",
+     "amount": 4913918.0,
+     "current_value_usd": 3234838.714342331,
+     "average_entry_value_usd": null,
+     "unrealized_pnl": null
+    }
+   ]
+  }
+ },
+ "transactions": {
+  "forward-industries": [
+   {
+    "date": 1757894400000,
+    "type": "buy",
+    "holding_net_change": 6822000.0,
+    "holding_balance": 6822000.0,
+    "transaction_value_usd": 1582704000.0,
+    "average_entry_value_usd": 232.0,
+    "source_url": "https://www.businesswire.com/news/home/20250914533324/en/Forward-Industries-Now-Holds-More-Than-6.8-Million-SOL-Tokens-as-It-Commences-Solana-Treasury-Strategy"
+   },
+   {
+    "date": 1760486400000,
+    "type": "buy",
+    "holding_net_change": 49599.06,
+    "holding_balance": 6871599.06,
+    "transaction_value_usd": 3448143.2,
+    "average_entry_value_usd": 69.52,
+    "source_url": "https://otp.tools.investis.com/clients/us/forward_industries1/usn/usnews-story.aspx?cid=565&newsid=102731"
+   },
+   {
+    "date": 1763251200000,
+    "type": "buy",
+    "holding_net_change": 38969.0,
+    "holding_balance": 6910568.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://www.businesswire.com/news/home/20251117292229/en/Forward-Industries-Total-Holdings-Rise-to-6.9-Million-SOL-as-of-November-15-2025"
+   },
+   {
+    "date": 1767139200000,
+    "type": "buy",
+    "holding_net_change": 51933.0,
+    "holding_balance": 6962501.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/38264/000168316826001997/forward_ex9901.htm"
+   },
+   {
+    "date": 1773705600000,
+    "type": "buy",
+    "holding_net_change": 51035.0,
+    "holding_balance": 7013536.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/38264/000168316826001997/forward_ex9901.htm"
+   },
+   {
+    "date": 1782777600000,
+    "type": "buy",
+    "holding_net_change": 508618.0,
+    "holding_balance": 7552698.0,
+    "transaction_value_usd": 39500000.0,
+    "average_entry_value_usd": 77.66,
+    "source_url": "https://www.globenewswire.com/news-release/2026/07/01/3320680/0/en/forward-industries-expands-solana-treasury-by-over-500k-sol-in-fiscal-q3-2026-now-holds-over-7-5m-sol.html"
+   },
+   {
+    "date": 1785715200000,
+    "type": "buy",
+    "holding_net_change": 254324.0,
+    "holding_balance": 7807022.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://www.globenewswire.com/news-release/2026/08/12/3344072/0/en/forward-industries-reports-fiscal-third-quarter-2026-financial-and-operating-results.html"
+   },
+   {
+    "date": 1789948800000,
+    "type": "buy",
+    "holding_net_change": 356978.0,
+    "holding_balance": 8164000.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://www.globenewswire.com/news-release/2026/09/21/3365847/0/en/forward-industries-sol-holdings-rise-to-approximately-8-16-million-sol.html"
+   },
+   {
+    "date": 1790812800000,
+    "type": "buy",
+    "holding_net_change": 337298.0,
+    "holding_balance": 8501298.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://www.globenewswire.com/news-release/2026/10/01/3373414/0/en/forward-industries-grows-sol-holdings-by-949k-to-8-5-million-sol-in-fiscal-fourth-quarter-increasing-sol-per-share-to-0-0806.html"
+   },
+   {
+    "date": 1794268800000,
+    "type": "buy",
+    "holding_net_change": 226396.0,
+    "holding_balance": 8727694.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://www.globenewswire.com/news-release/2026/11/10/3400206/0/en/forward-industries-grows-sol-holdings-to-approximately-8-7-million-sol-increasing-sol-per-share-to-0-0824.html"
+   }
+  ],
+  "defi-dev": [
+   {
+    "date": 1744070400000,
+    "type": "buy",
+    "holding_net_change": 2858.0,
+    "holding_balance": 2858.0,
+    "transaction_value_usd": 300775.92,
+    "average_entry_value_usd": 105.24,
+    "source_url": "https://defidevcorp.com/?tab=Purchases"
+   },
+   {
+    "date": 1744156800000,
+    "type": "buy",
+    "holding_net_change": 36044.0,
+    "holding_balance": 38902.0,
+    "transaction_value_usd": 4243820.56,
+    "average_entry_value_usd": 117.74,
+    "source_url": "https://defidevcorp.com/?tab=Purchases"
+   },
+   {
+    "date": 1744243200000,
+    "type": "buy",
+    "holding_net_change": 44158.0,
+    "holding_balance": 83060.0,
+    "transaction_value_usd": 4922733.84,
+    "average_entry_value_usd": 111.48,
+    "source_url": "https://defidevcorp.com/?tab=Purchases"
+   },
+   {
+    "date": 1744502400000,
+    "type": "buy",
+    "holding_net_change": 1010.0,
+    "holding_balance": 84070.0,
+    "transaction_value_usd": 130189.0,
+    "average_entry_value_usd": 128.9,
+    "source_url": "https://defidevcorp.com/?tab=Purchases"
+   },
+   {
+    "date": 1744588800000,
+    "type": "buy",
+    "holding_net_change": 79557.0,
+    "holding_balance": 163627.0,
+    "transaction_value_usd": 10480043.61,
+    "average_entry_value_usd": 131.73,
+    "source_url": "https://defidevcorp.com/?tab=Purchases"
+   },
+   {
+    "date": 1745280000000,
+    "type": "buy",
+    "holding_net_change": 88164.0,
+    "holding_balance": 251791.0,
+    "transaction_value_usd": 11507165.28,
+    "average_entry_value_usd": 130.52,
+    "source_url": "https://defidevcorp.com/?tab=Purchases"
+   },
+   {
+    "date": 1745366400000,
+    "type": "buy",
+    "holding_net_change": 65305.0,
+    "holding_balance": 317096.0,
+    "transaction_value_usd": 8463528.0,
+    "average_entry_value_usd": 129.6,
+    "source_url": "https://defidevcorp.com/?tab=Purchases"
+   },
+   {
+    "date": 1746489600000,
+    "type": "buy",
+    "holding_net_change": 82405.0,
+    "holding_balance": 399501.0,
+    "transaction_value_usd": 11172469.9,
+    "average_entry_value_usd": 135.58,
+    "source_url": "https://defidevcorp.com/?tab=Purchases"
+   },
+   {
+    "date": 1746662400000,
+    "type": "buy",
+    "holding_net_change": 20473.0,
+    "holding_balance": 419974.0,
+    "transaction_value_usd": 2977388.39,
+    "average_entry_value_usd": 145.43,
+    "source_url": "https://defidevcorp.com/?tab=Purchases"
+   },
+   {
+    "date": 1747008000000,
+    "type": "buy",
+    "holding_net_change": 172670.0,
+    "holding_balance": 592644.0,
+    "transaction_value_usd": 23622982.7,
+    "average_entry_value_usd": 136.81,
+    "source_url": "https://defidevcorp.com/?tab=Purchases"
+   },
+   {
+    "date": 1747267200000,
+    "type": "buy",
+    "holding_net_change": 16447.0,
+    "holding_balance": 609092.0,
+    "transaction_value_usd": 2296988.02,
+    "average_entry_value_usd": 139.66,
+    "source_url": "https://defidevcorp.com/?tab=Purchases"
+   },
+   {
+    "date": 1751500800000,
+    "type": "buy",
+    "holding_net_change": 17760.0,
+    "holding_balance": 626852.0,
+    "transaction_value_usd": 2700000.0,
+    "average_entry_value_usd": 152.03,
+    "source_url": "https://defidevcorp.com/?tab=Purchases"
+   },
+   {
+    "date": 1751932800000,
+    "type": "buy",
+    "holding_net_change": 47272.0,
+    "holding_balance": 674124.0,
+    "transaction_value_usd": 7000000.0,
+    "average_entry_value_usd": 148.08,
+    "source_url": "https://defidevcorp.com/?tab=Purchases"
+   },
+   {
+    "date": 1752105600000,
+    "type": "buy",
+    "holding_net_change": 153225.0,
+    "holding_balance": 827349.0,
+    "transaction_value_usd": 23700000.0,
+    "average_entry_value_usd": 154.67,
+    "source_url": "https://defidevcorp.com/?tab=Purchases"
+   },
+   {
+    "date": 1752192000000,
+    "type": "buy",
+    "holding_net_change": 10758.0,
+    "holding_balance": 838107.0,
+    "transaction_value_usd": 1700000.0,
+    "average_entry_value_usd": 158.02,
+    "source_url": "https://defidevcorp.com/?tab=Purchases"
+   },
+   {
+    "date": 1753056000000,
+    "type": "buy",
+    "holding_net_change": 140383.0,
+    "holding_balance": 978490.0,
+    "transaction_value_usd": 18700000.0,
+    "average_entry_value_usd": 133.21,
+    "source_url": "https://defidevcorp.com/?tab=Purchases"
+   },
+   {
+    "date": 1753747200000,
+    "type": "buy",
+    "holding_net_change": 181303.0,
+    "holding_balance": 1159793.0,
+    "transaction_value_usd": 28200000.0,
+    "average_entry_value_usd": 155.54,
+    "source_url": "https://defidevcorp.com/?tab=Purchases"
+   },
+   {
+    "date": 1754265600000,
+    "type": "buy",
+    "holding_net_change": 110466.0,
+    "holding_balance": 1270259.0,
+    "transaction_value_usd": 18400000.0,
+    "average_entry_value_usd": 166.57,
+    "source_url": "https://defidevcorp.com/?tab=Purchases"
+   },
+   {
+    "date": 1754956800000,
+    "type": "buy",
+    "holding_net_change": 4523.0,
+    "holding_balance": 1274782.0,
+    "transaction_value_usd": 808124.41,
+    "average_entry_value_usd": 178.67,
+    "source_url": ""
+   },
+   {
+    "date": 1755216000000,
+    "type": "buy",
+    "holding_net_change": 110000.0,
+    "holding_balance": 1384782.0,
+    "transaction_value_usd": 22184800.0,
+    "average_entry_value_usd": 201.68,
+    "source_url": "https://www.globenewswire.com/news-release/2025/08/15/3134223/0/en/DeFi-Dev-Corp-Purchases-22M-SOL-Grows-Treasury-to-1-42M-SOL.html"
+   },
+   {
+    "date": 1756339200000,
+    "type": "buy",
+    "holding_net_change": 407247.0,
+    "holding_balance": 1792029.0,
+    "transaction_value_usd": 76961538.06,
+    "average_entry_value_usd": 188.98,
+    "source_url": "https://www.globenewswire.com/news-release/2025/08/28/3140932/0/en/DeFi-Dev-Corp-Purchases-77M-SOL-Following-Recent-Equity-Raise.html"
+   },
+   {
+    "date": 1756944000000,
+    "type": "buy",
+    "holding_net_change": 196141.0,
+    "holding_balance": 2027817.0,
+    "transaction_value_usd": 39769549.16,
+    "average_entry_value_usd": 202.76,
+    "source_url": "https://www.globenewswire.com/news-release/2025/09/04/3144760/0/en/DeFi-Development-Corp-Acquires-196-141-SOL-Surpasses-2-Million-in-Total-SOL-Treasury-Holdings.html"
+   },
+   {
+    "date": 1758067200000,
+    "type": "buy",
+    "holding_net_change": 62745.0,
+    "holding_balance": 2095748.0,
+    "transaction_value_usd": 6700000.0,
+    "average_entry_value_usd": 106.78,
+    "source_url": "https://www.globenewswire.com/news-release/2025/09/17/3151591/0/en/DeFi-Development-Corp-Acquires-15M-of-SOL.html"
+   },
+   {
+    "date": 1760572800000,
+    "type": "buy",
+    "holding_net_change": 86307.0,
+    "holding_balance": 2195926.0,
+    "transaction_value_usd": 9572309.37,
+    "average_entry_value_usd": 110.91,
+    "source_url": "https://www.globenewswire.com/news-release/2025/10/16/3167939/0/en/DeFi-Development-Corp-Acquires-86-307-SOL.html"
+   },
+   {
+    "date": 1769817600000,
+    "type": "buy",
+    "holding_net_change": 25403.0,
+    "holding_balance": 2221329.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://defidevcorp.beehiiv.com/p/jan-2026"
+   },
+   {
+    "date": 1774915200000,
+    "type": "buy",
+    "holding_net_change": 1745.0,
+    "holding_balance": 2223074.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://defidevcorp.beehiiv.com/p/mar-2026-recap"
+   },
+   {
+    "date": 1778630400000,
+    "type": "buy",
+    "holding_net_change": 71502.0,
+    "holding_balance": 2294576.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://www.globenewswire.com/news-release/2026/05/13/3294454/0/en/defi-development-corp-reports-q1-2026-results-repurchases-4-4m-of-convertibles-at-41-discount.html"
+   },
+   {
+    "date": 1786492800000,
+    "type": "buy",
+    "holding_net_change": 16947.0,
+    "holding_balance": 2311523.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://www.globenewswire.com/news-release/2026/08/12/3344093/0/en/defi-development-corp-reports-q2-2026-results-grows-sol-per-share-24-year-over-year-outlines-q3-cost-efficiencies-and-capital-structure-simplification.html"
+   },
+   {
+    "date": 1787788800000,
+    "type": "buy",
+    "holding_net_change": 21909.0,
+    "holding_balance": 2333432.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://www.globenewswire.com/news-release/2026/08/27/3352003/0/en/dfdv-resumes-sol-purchases-expands-treasury-to-2-33m-sol-and-sol-equivalents.html"
+   },
+   {
+    "date": 1789344000000,
+    "type": "buy",
+    "holding_net_change": 55491.0,
+    "holding_balance": 2388923.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://www.globenewswire.com/news-release/2026/09/14/3361102/0/en/dfdv-expands-sol-treasury-to-2-39-million-sol-and-establishes-300-million-chad-atm-to-fuel-continued-growth.html"
+   },
+   {
+    "date": 1789948800000,
+    "type": "buy",
+    "holding_net_change": 101381.0,
+    "holding_balance": 2490304.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://www.globenewswire.com/news-release/2026/09/21/3365490/0/en/dfdv-grows-sol-treasury-4-in-one-week-as-accumulation-accelerates.html"
+   },
+   {
+    "date": 1790553600000,
+    "type": "buy",
+    "holding_net_change": 47706.0,
+    "holding_balance": 2538010.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://www.globenewswire.com/news-release/2026/09/28/3369824/0/en/dfdv-grows-sol-treasury-10-in-just-6-weeks-surpassing-2-5-million-sol-held.html"
+   },
+   {
+    "date": 1791158400000,
+    "type": "buy",
+    "holding_net_change": 26203.0,
+    "holding_balance": 2564213.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://www.globenewswire.com/news-release/2026/10/05/3374471/0/en/dfdv-preliminary-q3-26-estimates-indicate-double-digit-sps-growth-and-more-than-100-nav-per-share-growth-in-q3-sol-treasury-growth-rises-to-11-since-august-12.html"
+   },
+   {
+    "date": 1791763200000,
+    "type": "buy",
+    "holding_net_change": 22070.0,
+    "holding_balance": 2586283.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://www.globenewswire.com/news-release/2026/10/12/3378819/0/en/dfdv-continues-accumulating-sol-as-treasury-growth-rises-to-12-since-august-12-chad-hits-record-highs-despite-crypto-selloff.html"
+   },
+   {
+    "date": 1792368000000,
+    "type": "buy",
+    "holding_net_change": 3983.0,
+    "holding_balance": 2590266.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://www.globenewswire.com/news-release/2026/10/26/3388037/0/en/index.html"
+   },
+   {
+    "date": 1792972800000,
+    "type": "buy",
+    "holding_net_change": 5346.0,
+    "holding_balance": 2595612.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://www.globenewswire.com/news-release/2026/10/26/3388037/0/en/index.html"
+   },
+   {
+    "date": 1793577600000,
+    "type": "buy",
+    "holding_net_change": 5336.0,
+    "holding_balance": 2600948.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://www.globenewswire.com/news-release/2026/11/02/3393117/0/en/defi-development-corp-surpasses-2-6-million-sol-as-chad-s-14-annualized-dividend-rate-takes-effect.html"
+   }
+  ],
+  "upexi": [
+   {
+    "date": 1745884800000,
+    "type": "buy",
+    "holding_net_change": 45733.0,
+    "holding_balance": 45733.0,
+    "transaction_value_usd": 6699884.5,
+    "average_entry_value_usd": 146.5,
+    "source_url": "https://ir.upexi.com/news-events/press-releases/detail/104/correction-from-source-upexi-purchases-45733-solana"
+   },
+   {
+    "date": 1746489600000,
+    "type": "buy",
+    "holding_net_change": 155767.0,
+    "holding_balance": 201500.0,
+    "transaction_value_usd": 23126726.49,
+    "average_entry_value_usd": 148.47,
+    "source_url": "https://ir.upexi.com/news-events/press-releases/detail/105/upexi-increases-solana-treasury-to-201500-solana-tokens"
+   },
+   {
+    "date": 1747008000000,
+    "type": "buy",
+    "holding_net_change": 326347.0,
+    "holding_balance": 527847.0,
+    "transaction_value_usd": 44128641.34,
+    "average_entry_value_usd": 135.22,
+    "source_url": "https://ir.upexi.com/news-events/press-releases/detail/106/upexi-buys-discounted-locked-sol-surpasses-100-million-of"
+   },
+   {
+    "date": 1747353600000,
+    "type": "buy",
+    "holding_net_change": 69155.0,
+    "holding_balance": 597002.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://ir.upexi.com/news-events/press-releases/detail/107/upexi-reports-first-quarter-2025-financial-results-and"
+   },
+   {
+    "date": 1748390400000,
+    "type": "buy",
+    "holding_net_change": 77879.0,
+    "holding_balance": 674881.0,
+    "transaction_value_usd": 11798668.5,
+    "average_entry_value_usd": 151.5,
+    "source_url": "https://ir.upexi.com/news-events/press-releases/detail/111/upexi-inc-buys-additional-locked-sol-at-a-discount-for"
+   },
+   {
+    "date": 1751932800000,
+    "type": "buy",
+    "holding_net_change": 60811.0,
+    "holding_balance": 735692.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://ir.upexi.com/news-events/press-releases/detail/120/upexi-inc-june-2025-monthly-update"
+   },
+   {
+    "date": 1752710400000,
+    "type": "buy",
+    "holding_net_change": 914308.0,
+    "holding_balance": 1650000.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://ir.upexi.com/news-events/press-releases/detail/123/upexi-announces-closing-of-approximately-150-million"
+   },
+   {
+    "date": 1753056000000,
+    "type": "buy",
+    "holding_net_change": 100000.0,
+    "holding_balance": 1818809.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://ir.upexi.com/news-events/press-releases/detail/124/upexi-grows-treasury-to-1-819-million-sol-worth-331"
+   },
+   {
+    "date": 1753228800000,
+    "type": "buy",
+    "holding_net_change": 83000.0,
+    "holding_balance": 1901809.0,
+    "transaction_value_usd": 16711220.0,
+    "average_entry_value_usd": 201.34,
+    "source_url": "https://ir.upexi.com/news-events/press-releases/detail/125/upexi-purchases-83000-sol-grows-treasury-to-1-9-million"
+   },
+   {
+    "date": 1754265600000,
+    "type": "buy",
+    "holding_net_change": 98709.0,
+    "holding_balance": 2000518.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://ir.upexi.com/news-events/press-releases/detail/128/upexi-surpasses-2-million-sol-in-its-treasury"
+   },
+   {
+    "date": 1757548800000,
+    "type": "buy",
+    "holding_net_change": 17901.0,
+    "holding_balance": 2018419.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://www.globenewswire.com/news-release/2025/09/11/3148495/0/en/Upexi-Adjusted-SOL-per-Share-Increases-129-Since-Treasury-Launch.html"
+   },
+   {
+    "date": 1767139200000,
+    "type": "buy",
+    "holding_net_change": 154785.0,
+    "holding_balance": 2173204.0,
+    "transaction_value_usd": 19341218.0,
+    "average_entry_value_usd": 124.96,
+    "source_url": "https://ir.upexi.com/news-events/press-releases/detail/153/upexi-reports-fiscal-second-quarter-2026-financial-results"
+   }
+  ],
+  "solana-company": [
+   {
+    "date": 1758499200000,
+    "type": "buy",
+    "holding_net_change": 760190.0,
+    "holding_balance": 760190.0,
+    "transaction_value_usd": 175603890.0,
+    "average_entry_value_usd": 231.0,
+    "source_url": "https://www.globenewswire.com/news-release/2025/09/22/3153779/0/en/Helius-NASDAQ-HSDT-Begins-Purchases-of-SOL-the-Native-Asset-of-Solana-Blockchain.html"
+   },
+   {
+    "date": 1759708800000,
+    "type": "buy",
+    "holding_net_change": 1439810.0,
+    "holding_balance": 2200000.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://www.globenewswire.com/news-release/2025/10/06/3161658/0/en/Solana-Company-NASDAQ-HSDT-Formerly-Helius-Continues-Amassing-SOL-the-Native-Asset-of-Solana-Blockchain.html"
+   },
+   {
+    "date": 1761696000000,
+    "type": "buy",
+    "holding_net_change": 100000.0,
+    "holding_balance": 2300000.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://www.globenewswire.com/news-release/2025/10/29/3176511/0/en/Solana-Company-Announces-Updated-SOL-Holdings-and-Industry-Leading-Staking-Yield.html"
+   },
+   {
+    "date": 1767139200000,
+    "type": "sell",
+    "holding_net_change": -235283.0,
+    "holding_balance": 2064717.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": -0.0,
+    "source_url": "https://ir.solanacompany.co/static-files/2485a08c-807a-46c0-8c97-88e142ec24c3"
+   }
+  ],
+  "galaxy-digital-holdings-ltd": [
+   {
+    "date": 1754352000000,
+    "type": "buy",
+    "holding_net_change": 1098828.0,
+    "holding_balance": 1098828.0,
+    "transaction_value_usd": 165717000.0,
+    "average_entry_value_usd": 150.81,
+    "source_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001859392/379a5701-72b8-4ee3-8ba7-724e70fc5564.html#"
+   },
+   {
+    "date": 1759190400000,
+    "type": "sell",
+    "holding_net_change": -439621.0,
+    "holding_balance": 659207.0,
+    "transaction_value_usd": 28662000.0,
+    "average_entry_value_usd": -65.2,
+    "source_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001859392/aee7e280-0073-4cda-9dbd-0c9258d64b44.pdf"
+   },
+   {
+    "date": 1767139200000,
+    "type": "buy",
+    "holding_net_change": 116082.0,
+    "holding_balance": 775289.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://investor.galaxy.com/static-files/c50e544d-81dd-4d8b-93e7-3e408b9bbbc7"
+   },
+   {
+    "date": 1774915200000,
+    "type": "sell",
+    "holding_net_change": -189096.0,
+    "holding_balance": 586193.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": -0.0,
+    "source_url": "https://investor.galaxy.com/static-files/b7ffbebc-97a9-45a6-98f6-22c174683d55"
+   },
+   {
+    "date": 1782777600000,
+    "type": "buy",
+    "holding_net_change": 174642.0,
+    "holding_balance": 760835.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://investor.galaxy.com/static-files/828a6f22-b8eb-4390-bd2f-e67d73312b6b"
+   }
+  ],
+  "yueda-digital-holding": [
+   {
+    "date": 1756944000000,
+    "type": "buy",
+    "holding_net_change": 296367.0,
+    "holding_balance": 296367.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://airnettechnology.gcs-web.com/news-releases/news-release-details/airnet-receives-solana-warrant-exercise"
+   },
+   {
+    "date": 1757376000000,
+    "type": "buy",
+    "holding_net_change": 453598.0,
+    "holding_balance": 749965.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://airnettechnology.gcs-web.com/news-releases/news-release-details/investor-support-airnets-strategy-continues-additional-sol"
+   }
+  ],
+  "sol-strategies": [
+   {
+    "date": 1718150400000,
+    "type": "buy",
+    "holding_net_change": 6131.0,
+    "holding_balance": 6131.0,
+    "transaction_value_usd": 915358.3,
+    "average_entry_value_usd": 149.3,
+    "source_url": "https://solstrategies.io/cypherpunk-holdings-announces-successful-completion-of-normal-course-issuer-bid/"
+   },
+   {
+    "date": 1721088000000,
+    "type": "buy",
+    "holding_net_change": 56872.0,
+    "holding_balance": 63003.0,
+    "transaction_value_usd": 9094970.24,
+    "average_entry_value_usd": 159.92,
+    "source_url": "https://solstrategies.io/cypherpunk-announces-corporate-update-on-current-solana-holdings-solana-staking-activity-and-solana-trading-strategy/"
+   },
+   {
+    "date": 1722384000000,
+    "type": "buy",
+    "holding_net_change": 23291.0,
+    "holding_balance": 86294.0,
+    "transaction_value_usd": 4170020.64,
+    "average_entry_value_usd": 179.04,
+    "source_url": "https://solstrategies.io/cypherpunk-announces-corporate-update-on-current-holdings/"
+   },
+   {
+    "date": 1727913600000,
+    "type": "buy",
+    "holding_net_change": 14469.0,
+    "holding_balance": 100763.0,
+    "transaction_value_usd": 2032171.05,
+    "average_entry_value_usd": 140.45,
+    "source_url": "https://solstrategies.io/cypherpunk-announces-corporate-update-on-current-solana-holdings-solana-staking-activity-and-solana-trading-strategy/"
+   },
+   {
+    "date": 1728518400000,
+    "type": "buy",
+    "holding_net_change": 4131.0,
+    "holding_balance": 104894.0,
+    "transaction_value_usd": 630142.74,
+    "average_entry_value_usd": 152.54,
+    "source_url": "https://solstrategies.io/sol-strategies-boosts-sol-holdings/"
+   },
+   {
+    "date": 1730160000000,
+    "type": "buy",
+    "holding_net_change": 12389.0,
+    "holding_balance": 117283.0,
+    "transaction_value_usd": 2206976.46,
+    "average_entry_value_usd": 178.14,
+    "source_url": "https://solstrategies.io/sol-strategies-sells-bitcoin-buys-solana/"
+   },
+   {
+    "date": 1733875200000,
+    "type": "buy",
+    "holding_net_change": 13853.0,
+    "holding_balance": 131136.0,
+    "transaction_value_usd": 3295767.23,
+    "average_entry_value_usd": 237.91,
+    "source_url": "https://solstrategies.io/sol-strategies-sells-bitcoin-to-increase-solana-holdings/"
+   },
+   {
+    "date": 1737936000000,
+    "type": "buy",
+    "holding_net_change": 19100.0,
+    "holding_balance": 150236.0,
+    "transaction_value_usd": 4604437.0,
+    "average_entry_value_usd": 241.07,
+    "source_url": "https://solstrategies.io/sol-strategies-purchases-19100-solana-increases-overall-holdings-to-58-4m-cad/"
+   },
+   {
+    "date": 1739145600000,
+    "type": "buy",
+    "holding_net_change": 24372.0,
+    "holding_balance": 174608.0,
+    "transaction_value_usd": 4885367.4,
+    "average_entry_value_usd": 200.45,
+    "source_url": "https://solstrategies.io/sol-strategies-purchases-24374-sol-increases-total-sol-holdings-by-cad-7-3-million-to-214342-sol/"
+   },
+   {
+    "date": 1739836800000,
+    "type": "buy",
+    "holding_net_change": 12456.0,
+    "holding_balance": 187064.0,
+    "transaction_value_usd": 2216171.52,
+    "average_entry_value_usd": 177.92,
+    "source_url": "https://solstrategies.io/sol-strategies-purchases-12456-sol-increases-total-sol-holdings-by-cad-3-6-million-to-226798-sol/"
+   },
+   {
+    "date": 1740268800000,
+    "type": "buy",
+    "holding_net_change": 10354.0,
+    "holding_balance": 197418.0,
+    "transaction_value_usd": 1783062.34,
+    "average_entry_value_usd": 172.21,
+    "source_url": "https://solstrategies.io/sol-strategies-to-announce-first-quarter-2025-financial-results-on-march-3-2025-provides-update-on-sol-purchases-and-investor-relations-firm-engagement/"
+   },
+   {
+    "date": 1741305600000,
+    "type": "buy",
+    "holding_net_change": 24000.0,
+    "holding_balance": 221418.0,
+    "transaction_value_usd": 3442800.0,
+    "average_entry_value_usd": 143.45,
+    "source_url": "https://solstrategies.io/sol-strategies-provides-update-on-sol-purchases/"
+   },
+   {
+    "date": 1746057600000,
+    "type": "buy",
+    "holding_net_change": 122524.0,
+    "holding_balance": 343942.0,
+    "transaction_value_usd": 18100470.52,
+    "average_entry_value_usd": 147.73,
+    "source_url": "https://solstrategies.io/sol-strategies-provides-update-on-sol-purchases-2/"
+   },
+   {
+    "date": 1748476800000,
+    "type": "buy",
+    "holding_net_change": 26478.37,
+    "holding_balance": 370420.37,
+    "transaction_value_usd": 4700000.0,
+    "average_entry_value_usd": 177.5,
+    "source_url": "https://solstrategies.io/sol-strategies-provides-update-on-sol-purchases-may-2025/"
+   },
+   {
+    "date": 1751414400000,
+    "type": "buy",
+    "holding_net_change": 54306.63,
+    "holding_balance": 424727.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://solstrategies.io/press-releases/sol-strategies-monthly-update-jun25"
+   },
+   {
+    "date": 1754352000000,
+    "type": "buy",
+    "holding_net_change": 58574.63,
+    "holding_balance": 428995.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://solstrategies.io/press-releases/sol-strategies-monthly-update-one-step-closer-to-nasdaq-dual-listing"
+   },
+   {
+    "date": 1756857600000,
+    "type": "buy",
+    "holding_net_change": 6069.0,
+    "holding_balance": 435064.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://solstrategies.io/press-releases/sol-strategies-august-monthly-business-update"
+   },
+   {
+    "date": 1759449600000,
+    "type": "sell",
+    "holding_net_change": -31.0,
+    "holding_balance": 435033.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": -0.0,
+    "source_url": "https://solstrategies.io/press-releases/sol-strategies-september-monthly-business-update"
+   },
+   {
+    "date": 1760400000000,
+    "type": "buy",
+    "holding_net_change": 88433.0,
+    "holding_balance": 523497.0,
+    "transaction_value_usd": 17149811.69,
+    "average_entry_value_usd": 193.93,
+    "source_url": "https://solstrategies.io/press-releases/sol-strategies-announces-purchase-of-88433-sol-from-life-offering-proceeds"
+   },
+   {
+    "date": 1761868800000,
+    "type": "buy",
+    "holding_net_change": 3016.0,
+    "holding_balance": 526513.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://solstrategies.io/press-releases/sol-strategies-october-monthly-business-update"
+   },
+   {
+    "date": 1764460800000,
+    "type": "buy",
+    "holding_net_change": 124.0,
+    "holding_balance": 526637.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://solstrategies.io/press-releases/sol-strategies-november-monthly-business-update"
+   },
+   {
+    "date": 1767139200000,
+    "type": "sell",
+    "holding_net_change": -3503.0,
+    "holding_balance": 523134.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": -0.0,
+    "source_url": "https://solstrategies.io/press-releases/sol-strategies-december-2025-monthly-business-update"
+   },
+   {
+    "date": 1769817600000,
+    "type": "buy",
+    "holding_net_change": 7117.0,
+    "holding_balance": 530251.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://solstrategies.io/press-releases/sol-strategies-january-2026-monthly-business-update"
+   },
+   {
+    "date": 1772236800000,
+    "type": "sell",
+    "holding_net_change": -12112.0,
+    "holding_balance": 518139.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": -0.0,
+    "source_url": "https://solstrategies.io/press-releases/sol-strategies-february-2026-monthly-business-update"
+   },
+   {
+    "date": 1774915200000,
+    "type": "buy",
+    "holding_net_change": 14901.0,
+    "holding_balance": 533040.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://solstrategies.io/press-releases/sol-strategies-march-2026-monthly-business-update"
+   }
+  ],
+  "phoenix-group-plc": [
+   {
+    "date": 1753920000000,
+    "type": "buy",
+    "holding_net_change": 630000.0,
+    "holding_balance": 630000.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://phoenixgroupuae.com/news/phoenix-group-announces-q2-2025-results-robust-mining-150m-crypto-treasury-formalized-ai-expansion-stock-price-surged-72-percent-in-quarter"
+   },
+   {
+    "date": 1759190400000,
+    "type": "buy",
+    "holding_net_change": 12000.0,
+    "holding_balance": 642000.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://phoenixgroupuae.com/news/phoenix-group-delivers-strong-q3-results-with-rising-revenue-and-global-expansion"
+   },
+   {
+    "date": 1767139200000,
+    "type": "sell",
+    "holding_net_change": -133926.0,
+    "holding_balance": 508074.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": -0.0,
+    "source_url": "https://phoenixgroupuae.com/news/phoenix-group-reports-q4-and-fy-2025-results-advances-infrastructure-expansion-and-efficiency"
+   }
+  ],
+  "bitgo-holdings": [
+   {
+    "date": 1774915200000,
+    "type": "buy",
+    "holding_net_change": 318375.0,
+    "holding_balance": 318375.0,
+    "transaction_value_usd": 34833000.0,
+    "average_entry_value_usd": 109.41,
+    "source_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001740604/000174060426000031/btgo-20260331.htm"
+   }
+  ],
+  "defi-technologies": [
+   {
+    "date": 1721260800000,
+    "type": "buy",
+    "holding_net_change": 12775.0,
+    "holding_balance": 12775.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://www.prnewswire.com/news-releases/defi-technologies-expands-btc-treasury-holdings-and-diversifies-into-solana-core-and-core-dao-staking-302200118.html"
+   },
+   {
+    "date": 1743379200000,
+    "type": "buy",
+    "holding_net_change": 1600.0,
+    "holding_balance": 14375.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://www.newswire.ca/news-releases/defi-technologies-inc-announces-record-2024-financial-results-adjusted-revenues-of-c-204-4-million-us-144-8-million-adjusted-ebitda-of-116-1-million-us-80-4-million-and-adjusted-net-income-of-c-115-07-million-us-84-million-and-notable-strat-832251399.html"
+   },
+   {
+    "date": 1754524800000,
+    "type": "buy",
+    "holding_net_change": 46625.0,
+    "holding_balance": 61000.0,
+    "transaction_value_usd": 0.0,
+    "average_entry_value_usd": 0.0,
+    "source_url": "https://www.newswire.ca/news-releases/defi-technologies-provides-monthly-corporate-update-valour-reports-us-947-million-c-1-3-billion-in-aum-and-monthly-net-inflows-of-us-14-4-million-c-19-8-million-in-july-2025-among-other-key-developments-889770272.html"
+   }
+  ]
+ },
+ "quotes": {
+  "FWDI": {
+   "price": 3.67,
+   "market_cap": 279977694.0,
+   "previous_close": 3.77,
+   "pct_24h": -2.65252,
+   "timestamp": 1796245200
+  },
+  "DFDV": {
+   "price": 2.43,
+   "market_cap": 79268520.0,
+   "previous_close": 2.52,
+   "pct_24h": -3.57143,
+   "timestamp": 1796245201
+  },
+  "UPXI": {
+   "price": 0.4826,
+   "market_cap": 42881612.0,
+   "previous_close": 0.4928,
+   "pct_24h": -2.06981,
+   "timestamp": 1796245200
+  },
+  "HSDT": {
+   "price": 1.61,
+   "market_cap": 94002547.0,
+   "previous_close": 1.63,
+   "pct_24h": -1.22699,
+   "timestamp": 1796245201
+  },
+  "STKE": {
+   "price": 0.9699,
+   "market_cap": 38298323.0,
+   "previous_close": 0.955,
+   "pct_24h": 1.56021,
+   "timestamp": 1796245200
+  }
+ },
+ "onchain": {
+  "prices": {
+   "FWDtiB5fXHdVAewPqvHPL2dh4aBC1C6GacQbePoQXKjz": {
+    "price": 3.6833483755312058,
+    "volume_24h": 11102.9168950068,
+    "liquidity_usd": 47764.20228958458
+   },
+   "Xs2yquAgsHByNzx68WJC55WHjHBvG9JsMB7CWjTLyPy": {
+    "price": 2.498492900504893,
+    "volume_24h": 65434.8335318188,
+    "liquidity_usd": 66185.48529290713
+   }
+  },
+  "fetched_at": "2026-12-03T05:01:21.728220+00:00",
+  "payment": {
+   "transaction": "vC5ytCY7rc7Qu5KaArBQM5fkPxVnMoTad8hKmsFP7i9TDzsUeEW1J9oUk5XZSw6rztaq4A7N9tVnrinMJuGv5iy",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "amount_usdc": 0.005
+  }
+ },
+ "wallet_balance_usdc": 5.2405,
+ "wallet_address": "FkRttGMf3G7onLEs4JtoaXEbVNo1kVUe2f6KfTWy9PGB"
+}

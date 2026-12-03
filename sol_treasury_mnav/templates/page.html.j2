@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOL Treasury mNAV</title>
+<meta name="description" content="Public companies holding SOL: holdings, cost, mNAV, and mNAV after hours from tokenized shares on Solana.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+{{ css | safe }}
+/* standalone page chrome */
+.page { max-width: 1180px; margin: 0 auto; padding: 1.5rem 16px 3rem; }
+.page-head { margin-bottom: 1.2rem; }
+.page-head .eyebrow { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--text-muted); }
+.page-head h1 { font-size: 1.6rem; margin: .3rem 0 .4rem; }
+.page-head p { color: var(--text-muted); font-size: .9rem; margin: 0; }
+.page-head a, .page-foot a { color: var(--accent, #4c8dff); }
+.demo-banner { margin: .9rem 0 0; padding: .55rem .8rem; border: 1px solid var(--border, #333); border-radius: 8px; font-size: .82rem; color: var(--text-muted); }
+.page-foot { margin-top: 2rem; font-size: .78rem; color: var(--text-muted); line-height: 1.6; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="page-head">
+    <div class="eyebrow">Solana treasury companies · mNAV tracker</div>
+    <h1>SOL Treasury mNAV</h1>
+    <p>Which public companies hold SOL, what they paid, and what the market values them at. After the Nasdaq close, mNAV keeps updating from the companies' tokenized shares trading on Solana. Live every day on <a href="https://dailymarket.report/#sol-treasuries" target="_blank" rel="noopener">dailymarket.report</a>.</p>
+    {% if demo %}<div class="demo-banner">Demo mode: rendered from the bundled snapshot of {{ snapshot_str }}. Run without <code>--demo</code> and with API keys for live data.</div>{% endif %}
+  </header>
+
+  {%- macro cg_credit(extra='', px=16) -%}
+  <a class="sol-cg{{ extra }}" href="https://www.coingecko.com/en/treasuries/solana" target="_blank" rel="noopener"><img src="{{ cg_logo }}" alt="" width="{{ px }}" height="{{ px }}">Data provided by CoinGecko</a>
+  {%- endmacro -%}
+
+  {%- set st = sol_treasuries -%}
+  <section class="section" id="sol-treasuries">
+    <div class="section-header">
+      <h2 class="section-title">SOL Treasuries</h2>
+      <span class="section-judgement {{ st.section_judgement_class }}">{{ st.section_judgement_label }}<span class="tip" data-tip-key="sol-verdict">i</span></span>
+    </div>
+    <div class="section-meta sol-meta">
+      <span class="last-updated">Data as of {{ refresh_str }}</span>
+      <span class="sources-link"><span class="tip" data-tip-key="sources">Sources ⓘ</span></span>
+      {{ cg_credit() }}
+    </div>
+    <p class="section-prose" style="margin-top:0;font-size:.85rem;color:var(--text-muted)">{{ st.intro_paragraph | safe }}</p>
+
+    <div class="ms-row-head"><span class="sector-eyebrow">SOL Held by Public Companies</span></div>
+    <div class="ms-grid sol-tiles">
+      <div class="ms-stat"><div class="ms-k">SOL Held</div><div class="ms-v-row"><span class="ms-v">{{ st.tiles.held_str }}</span></div><div class="ms-d muted">across all listed holders</div></div>
+      <div class="ms-stat"><div class="ms-k">Share of Supply</div><div class="ms-v-row"><span class="ms-v">{{ st.tiles.share_str }}</span></div><div class="ms-d muted">{% if st.tiles.circ_str %}of {{ st.tiles.circ_str }} circulating SOL{% else %}of circulating SOL{% endif %}</div></div>
+      <div class="ms-stat"><div class="ms-k">Value</div><div class="ms-v-row"><span class="ms-v">{{ st.tiles.value_str }}</span>{% if st.tiles.change_str %}<span class="ms-vch {{ st.tiles.change_class }}">{{ st.tiles.change_str }}</span>{% endif %}</div><div class="ms-d muted">at {{ st.tiles.price_str }} per SOL</div></div>
+      <div class="ms-stat"><div class="ms-k">Companies</div><div class="ms-v-row"><span class="ms-v">{{ st.tiles.companies }}</span></div><div class="ms-d muted">listed companies holding SOL</div></div>
+      <div class="ms-stat"><div class="ms-k">Below NAV<span class="tip" data-tip-key="sol-mnav">i</span></div><div class="ms-v-row"><span class="ms-v">{{ st.tiles.below_str }}</span></div><div class="ms-d muted">rated companies under 1× mNAV</div></div>
+    </div>
+
+    {% if st.after_hours %}{%- set ah = st.after_hours -%}
+    <div class="oc-block">
+      <div class="oc-block-head">
+        <div><div class="oc-title">mNAV After Hours</div><div class="oc-sub">Nasdaq closes at {{ ah.close_hour_utc }} UTC. Tokenized shares keep trading on Solana, so mNAV updates nights and weekends.</div></div>
+        {% if ah.wallet_url %}<a class="x402-badge" href="{{ ah.wallet_url }}" target="_blank" rel="noopener"><span class="x402-tag">x402</span>Paid per query via x402 · USDC on Solana</a>{% endif %}
+      </div>
+      <div class="oc-cards">
+        {% for c in ah.cards %}
+        <div class="oc-card">
+          <div class="oc-head"><div><div class="name">{{ c.name }}</div><div class="ticker">{{ c.ticker }} · {{ c.token }} by {{ c.issuer }}</div></div>
+            <a class="oc-mint" href="https://solscan.io/token/{{ c.mint }}" target="_blank" rel="noopener">{{ c.mint_short }}</a></div>
+          <div class="oc-grid">
+            <div><div class="k">{{ ah.nasdaq_label }}</div><div class="v">{{ c.nasdaq_str }}</div><div class="src">{{ ah.nasdaq_sub }}</div></div>
+            <div><div class="k">Onchain on Solana</div>{% if c.onchain is not none %}<div class="v oc-now">{{ c.onchain_str }} <span class="{{ c.gap_class }} oc-gap">{{ c.gap_str }}</span></div><div class="src">{{ ah.onchain_at_str }} · {{ c.venue }}</div>{% else %}<div class="v muted">n/a</div><div class="src">no onchain price this run</div>{% endif %}</div>
+            <div><div class="k">{{ ah.mnav_nasdaq_label }}<span class="tip" data-tip-key="sol-mnav-close">i</span></div><div class="v">{{ c.mnav_close_str }}</div><div class="src">Nasdaq price</div></div>
+            <div><div class="k">mNAV now<span class="tip" data-tip-key="sol-mnav-now">i</span></div>{% if c.mnav_now is not none %}<div class="v oc-now">{{ c.mnav_now_str }} <span class="{{ c.mnav_change_class }} oc-gap">{{ c.mnav_change_str }}</span></div><div class="src">onchain price</div>{% else %}<div class="v muted">n/a</div><div class="src">needs the onchain price</div>{% endif %}</div>
+          </div>
+          {% if c.onchain is not none %}<div class="oc-trust">24h volume {{ c.volume_str }} · liquidity {{ c.liquidity_str }}{% if c.thin %} <span class="sol-pill sol-pill-amb">thin liquidity</span>{% endif %}</div>{% endif %}
+        </div>
+        {% endfor %}
+      </div>
+      <div class="oc-note">{{ ah.state_note }}</div>
+      <div class="oc-foot">
+        {% if ah.payment_tx_url %}<span>Latest payment {{ ah.payment_amount_str or '0.005' }} USDC for one query covering both tokens · <a href="{{ ah.payment_tx_url }}" target="_blank" rel="noopener">{{ ah.payment_tx_short }}</a></span>
+        {% elif ah.has_onchain %}<span>Onchain prices are from this run's query; no payment receipt was returned.</span>
+        {% else %}<span>No onchain query this run, so mNAV now is not shown.</span>{% endif %}
+        {{ cg_credit(' sol-cg-sm', 14) }}
+      </div>
+    </div>
+    {% endif %}
+
+    <div class="ms-row-head" style="margin-top:1.2rem"><span class="sector-eyebrow">Largest Holders · Cost, Valuation &amp; Distance to Cost</span></div>
+    <div class="macro-table-wrap sol-scroll">
+      <table class="data-table trs-table sol-table">
+        <thead>
+          <tr>
+            <th>Company</th>
+            <th class="num sol-hide-m">SOL Held</th>
+            <th class="num sol-hide-m">Value</th>
+            <th class="num sol-hide-m">Avg Cost<span class="tip" data-tip-key="sol-avg-cost">i</span></th>
+            <th class="num">Price vs Cost<span class="tip" data-tip-key="treasury-vs-cost">i</span></th>
+            <th class="num">mNAV<span class="tip" data-tip-key="sol-mnav">i</span></th>
+            <th class="num sol-hide-m">SOL to Cost<span class="tip" data-tip-key="sol-to-cost">i</span></th>
+            <th class="num sol-hide-m">Last Activity</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for r in st.rows %}
+          <tr>
+            <td><div class="name">{{ r.name }}</div><div class="ticker"><span>{{ r.ticker }}</span><span class="sol-only-m"> · {{ r.held_str }} SOL</span></div></td>
+            <td class="num sol-hide-m">{{ r.held_str }}</td>
+            <td class="num sol-hide-m">{{ r.value_str }}</td>
+            <td class="num sol-hide-m">{% if r.avg_cost_str %}{{ r.avg_cost_str }}<div class="trs-src">{{ r.cost_total_str }} total{% if r.coverage_str %} · {{ r.coverage_str }}{% endif %}</div><div class="trs-src">{{ r.cost_source }}</div>{% else %}<span class="muted trs-word">{{ r.cost_word }}</span>{% endif %}</td>
+            <td class="num">{% if r.vs_cost_str %}<span class="{{ r.vs_cost_class }}">{{ r.vs_cost_str }}</span> <span class="trs-sub trs-dt">{{ r.pnl_str }}</span>{% else %}<span class="muted trs-word">{{ r.cost_word }}</span>{% endif %}</td>
+            <td class="num">{% if r.mnav_str %}<span class="{{ r.mnav_class }}">{{ r.mnav_str }}</span><div class="trs-src">mcap via FMP</div><div><span class="sol-pill {{ 'sol-pill-neg' if r.mnav < 1 else 'sol-pill-pos' }}">{{ r.nav_pill }}</span></div>{% else %}<span class="muted trs-word">{{ r.mnav_word }}</span>{% endif %}</td>
+            <td class="num sol-hide-m">{% if r.to_cost %}<span class="{{ r.to_cost.class }}">{{ r.to_cost.str }}</span><div class="trs-src">{{ r.to_cost.note }}</div>{% else %}<span class="muted trs-word">{{ r.cost_word }}</span>{% endif %}</td>
+            <td class="num sol-hide-m">{% if r.last_str %}{{ r.last_str }}<div class="trs-src">{{ r.last_kind }}</div>{% else %}<span class="muted trs-word">no activity tracked</span>{% endif %}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    {% if st.charts %}
+    <div class="ms-row-head sol-head-flex" style="margin-top:1.4rem"><span class="sector-eyebrow">Holdings Over Time · Largest SOL Treasuries</span>{{ cg_credit(' sol-cg-sm', 14) }}</div>
+    <div class="sol-charts">
+      {% for c in st.charts %}
+      <div class="sol-chart-card">
+        <div class="sol-chart-head"><span class="sol-chart-title">{{ c.name }}</span><span class="sol-chart-sub">{{ c.latest_str }}</span></div>
+        <div class="sol-chart" role="img" aria-label="{{ c.aria }}">
+          <div class="sol-chart-y">{% for t in st.chart_y_ticks %}<span style="top:{{ t.top }}%">{{ t.label }}</span>{% endfor %}</div>
+          <div class="sol-chart-plot">
+            <svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true">
+              {% for t in st.chart_y_ticks %}<line class="grid" x1="0" x2="1000" y1="{{ t.top }}" y2="{{ t.top }}" vector-effect="non-scaling-stroke"/>{% endfor %}
+              <path class="area" d="{{ c.area }}"/>
+              <path class="line" d="{{ c.path }}" vector-effect="non-scaling-stroke"/>
+            </svg>
+            <svg aria-hidden="false">
+              {% for d in c.dots %}<circle class="dot{{ ' sell' if d.sell }}" cx="{{ d.cx }}%" cy="{{ d.cy }}%" r="3.5"><title>{{ d.title | safe }}</title></circle>{% endfor %}
+            </svg>
+            <div class="sol-chart-x">{% for t in st.chart_x_ticks %}<span style="left:{{ t.left }}%">{{ t.label }}</span>{% endfor %}</div>
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    <p class="trs-note">Each dot is a purchase or sale that CoinGecko tracks from company announcements. Hover over a dot for the date, amount and price paid. Hollow dots are sales.</p>
+    {% endif %}
+  </section>
+
+  <footer class="page-foot">
+    Data provided by <a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener">CoinGecko</a> (REST API and onchain API, the latter paid per query over x402 in USDC on Solana) and Financial Modeling Prep. Built for the CoinGecko × Superteam Long Tail hackathon, December 2026. Not investment advice.
+  </footer>
+</div>
+<div class="tooltip-pop" id="tooltipPop" role="tooltip"></div>
+<script>
+{% include "_glossary.js.j2" %}
+  const tooltipPop = document.getElementById('tooltipPop');
+  let activeTip = null;
+  function showTip(el) {
+    const def = GLOSSARY[el.getAttribute('data-tip-key')];
+    if (!def) return;
+    tooltipPop.innerHTML = '<div class="tip-title">' + def.t + '</div>' + def.b;
+    tooltipPop.classList.add('show');
+    activeTip = el; el.classList.add('active');
+    const r = el.getBoundingClientRect(), tw = tooltipPop.offsetWidth, th = tooltipPop.offsetHeight;
+    let left = r.left + r.width/2 - tw/2 + window.scrollX, top = r.bottom + 8 + window.scrollY;
+    if (left < 8) left = 8;
+    if (left + tw > window.innerWidth - 8) left = window.innerWidth - tw - 8;
+    if (top + th > window.innerHeight + window.scrollY - 8) top = r.top - th - 8 + window.scrollY;
+    tooltipPop.style.left = left + 'px'; tooltipPop.style.top = top + 'px';
+  }
+  function hideTip() {
+    tooltipPop.classList.remove('show');
+    if (activeTip) activeTip.classList.remove('active');
+    activeTip = null;
+  }
+  const hover = window.matchMedia('(hover: hover)').matches;
+  document.querySelectorAll('.tip').forEach(el => {
+    if (hover) { el.addEventListener('mouseenter', () => showTip(el)); el.addEventListener('mouseleave', hideTip); }
+    el.addEventListener('click', e => { e.preventDefault(); e.stopPropagation(); if (activeTip === el) hideTip(); else showTip(el); });
+  });
+  document.addEventListener('click', e => { if (!e.target.classList.contains('tip')) hideTip(); });
+  window.addEventListener('scroll', hideTip, { passive: true });
+  window.addEventListener('resize', hideTip);
+</script>
+</body>
+</html>

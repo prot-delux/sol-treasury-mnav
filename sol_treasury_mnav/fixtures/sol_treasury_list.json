@@ -1,0 +1,223 @@
+{
+ "total_holdings": 18822495.38,
+ "total_value_usd": 1330796851.271446,
+ "market_cap_dominance": 3.17,
+ "companies": [
+  {
+   "name": "Forward Industries",
+   "symbol": "FWDI.US",
+   "country": "US",
+   "total_holdings": 8727694.0,
+   "total_entry_value_usd": 0.0,
+   "total_current_value_usd": 617069493.6869041,
+   "percentage_of_total_supply": 1.472
+  },
+  {
+   "name": "DeFi Development Corp.",
+   "symbol": "DFDV.US",
+   "country": "US",
+   "total_holdings": 2600948.0,
+   "total_entry_value_usd": 0.0,
+   "total_current_value_usd": 183893439.14508986,
+   "percentage_of_total_supply": 0.439
+  },
+  {
+   "name": "Upexi",
+   "symbol": "UPXI.US",
+   "country": "US",
+   "total_holdings": 2173204.0,
+   "total_entry_value_usd": 325341218.0,
+   "total_current_value_usd": 153650883.2640506,
+   "percentage_of_total_supply": 0.367
+  },
+  {
+   "name": "Solana Company",
+   "symbol": "HSDT.US",
+   "country": "US",
+   "total_holdings": 2064717.0,
+   "total_entry_value_usd": 455149000.0,
+   "total_current_value_usd": 145980584.7680663,
+   "percentage_of_total_supply": 0.348
+  },
+  {
+   "name": "Galaxy Digital Holdings Ltd",
+   "symbol": "GLXY.US",
+   "country": "US",
+   "total_holdings": 760835.0,
+   "total_entry_value_usd": 96870000.0,
+   "total_current_value_usd": 53792911.189287305,
+   "percentage_of_total_supply": 0.128
+  },
+  {
+   "name": "Yueda Digital Holding",
+   "symbol": "YDKG.US",
+   "country": "KY",
+   "total_holdings": 749965.0,
+   "total_entry_value_usd": 0.0,
+   "total_current_value_usd": 53024375.37714991,
+   "percentage_of_total_supply": 0.126
+  },
+  {
+   "name": "SOL Strategies",
+   "symbol": "HODL.CN",
+   "country": "CA",
+   "total_holdings": 533040.0,
+   "total_entry_value_usd": 0.0,
+   "total_current_value_usd": 37687242.8060456,
+   "percentage_of_total_supply": 0.09
+  },
+  {
+   "name": "Phoenix Group PLC",
+   "symbol": "PHX.AD",
+   "country": "AE",
+   "total_holdings": 508074.0,
+   "total_entry_value_usd": 0.0,
+   "total_current_value_usd": 35922085.024461225,
+   "percentage_of_total_supply": 0.086
+  },
+  {
+   "name": "BitGo Holdings",
+   "symbol": "BTGO.US",
+   "country": "US",
+   "total_holdings": 318375.0,
+   "total_entry_value_usd": 34833000.0,
+   "total_current_value_usd": 22509897.809497915,
+   "percentage_of_total_supply": 0.054
+  },
+  {
+   "name": "DeFi Technologies",
+   "symbol": "DEFI.NE",
+   "country": "CA",
+   "total_holdings": 61000.0,
+   "total_entry_value_usd": 0.0,
+   "total_current_value_usd": 4312850.463696498,
+   "percentage_of_total_supply": 0.01
+  },
+  {
+   "name": "KIDZ AI Inc (formerly Classover Holdings)",
+   "symbol": "KIDZ.US",
+   "country": "US",
+   "total_holdings": 57793.0,
+   "total_entry_value_usd": 8550000.0,
+   "total_current_value_usd": 4086107.653252652,
+   "percentage_of_total_supply": 0.01
+  },
+  {
+   "name": "WIZE Inc (formerly Mobcast Holdings Inc.)",
+   "symbol": "3664.T",
+   "country": "JP",
+   "total_holdings": 50811.67,
+   "total_entry_value_usd": 5796190.66,
+   "total_current_value_usd": 3592510.4019785817,
+   "percentage_of_total_supply": 0.009
+  },
+  {
+   "name": "SOLAI Limited (formerly BIT Mining)",
+   "symbol": "SLAI.US",
+   "country": "US",
+   "total_holdings": 44412.0,
+   "total_entry_value_usd": 0.0,
+   "total_current_value_usd": 3140037.947437523,
+   "percentage_of_total_supply": 0.007
+  },
+  {
+   "name": "Torrent Capital",
+   "symbol": "TORR.V",
+   "country": "CA",
+   "total_holdings": 40039.0,
+   "total_entry_value_usd": 6483925.95,
+   "total_current_value_usd": 2830856.0609171167,
+   "percentage_of_total_supply": 0.007
+  },
+  {
+   "name": "Neptune Digital Assets",
+   "symbol": "NDA.V",
+   "country": "CA",
+   "total_holdings": 33312.0,
+   "total_entry_value_usd": 0.0,
+   "total_current_value_usd": 2355240.567977996,
+   "percentage_of_total_supply": 0.006
+  },
+  {
+   "name": "Exodus Movement",
+   "symbol": "EXOD.US",
+   "country": "US",
+   "total_holdings": 20673.0,
+   "total_entry_value_usd": 0.0,
+   "total_current_value_usd": 1461632.0923934053,
+   "percentage_of_total_supply": 0.003
+  },
+  {
+   "name": "DigitalX",
+   "symbol": "DCC.AX",
+   "country": "AU",
+   "total_holdings": 20423.0,
+   "total_entry_value_usd": 0.0,
+   "total_current_value_usd": 1443956.4757389114,
+   "percentage_of_total_supply": 0.003
+  },
+  {
+   "name": "Linekong Interactive Group Co., Ltd",
+   "symbol": "8267.HK",
+   "country": "CN",
+   "total_holdings": 18205.0,
+   "total_entry_value_usd": 3003825.0,
+   "total_current_value_usd": 1287138.404780242,
+   "percentage_of_total_supply": 0.003
+  },
+  {
+   "name": "The Brooker Group",
+   "symbol": "BTC.BK",
+   "country": "TH",
+   "total_holdings": 14706.0,
+   "total_entry_value_usd": 0.0,
+   "total_current_value_usd": 1039750.4740839461,
+   "percentage_of_total_supply": 0.002
+  },
+  {
+   "name": "DevvStream",
+   "symbol": "DEVS",
+   "country": "CA",
+   "total_holdings": 12127.64,
+   "total_entry_value_usd": 0.0,
+   "total_current_value_usd": 857454.062254823,
+   "percentage_of_total_supply": 0.002
+  },
+  {
+   "name": "Lion Group Holding",
+   "symbol": "LGHL.US",
+   "country": "SG",
+   "total_holdings": 10820.0,
+   "total_entry_value_usd": 0.0,
+   "total_current_value_usd": 765000.6888064938,
+   "percentage_of_total_supply": 0.002
+  },
+  {
+   "name": "Pioneer AI Foundry Inc",
+   "symbol": "JPEG.NE",
+   "country": "CA",
+   "total_holdings": 1321.0700000000002,
+   "total_entry_value_usd": 0.0,
+   "total_current_value_usd": 93402.90757500876,
+   "percentage_of_total_supply": 0.0
+  },
+  {
+   "name": "Remixpoint",
+   "symbol": "3825.T",
+   "country": "JP",
+   "total_holdings": 0.0,
+   "total_entry_value_usd": 2576063.18,
+   "total_current_value_usd": 0.0,
+   "percentage_of_total_supply": 0.0
+  },
+  {
+   "name": "SkyAI Inc (formerly Sharps Technology)",
+   "symbol": "SKYA.US",
+   "country": "US",
+   "total_holdings": 0.0,
+   "total_entry_value_usd": 403063288.0,
+   "total_current_value_usd": 0.0,
+   "percentage_of_total_supply": 0.0
+  }
+ ]
+}

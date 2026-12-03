@@ -1,0 +1,9 @@
+aiohttp>=3.9.5
+certifi>=2024.2.2
+jinja2>=3.1.4
+python-dotenv>=1.0.1
+httpx<0.28
+x402[svm]==2.13.1
+# solana 0.40+ removed solana.rpc.api, which x402 2.13.1 still imports
+solana==0.39.0
+pytest>=8

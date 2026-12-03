@@ -66,6 +66,7 @@ Real payments made by the live site, from the payer wallet [`FkRttGMf3G7onLEs4Jt
 
 - [First live payment, 2 Dec 2026 17:01 UTC](https://solscan.io/tx/4yNaBc1bMoKdt3NgnQrda263cGvVX1yBMENj3dH8aM3JYTEXXFURXpSjRxPiwxa5vXCCr6Q6o52VrGbA5i9o6inb).
 - [3 Dec 2026 05:01 UTC](https://solscan.io/tx/vC5ytCY7rc7Qu5KaArBQM5fkPxVnMoTad8hKmsFP7i9TDzsUeEW1J9oUk5XZSw6rztaq4A7N9tVnrinMJuGv5iy) (the run bundled as the demo snapshot).
+- [3 Dec 2026 08:30 UTC](https://solscan.io/tx/SRCKCcQucg8eDcujWpPey1GZ8t7Sfja1YdMdkRX29rbimVYbKX2Y81YUemCqYXggZZfg9L1rsTkPM8wKDo57dTX), paid by this repository's own code (`python -m sol_treasury_mnav`).
 
 At two runs a day the feature costs about $0.01 a day in USDC.
 
